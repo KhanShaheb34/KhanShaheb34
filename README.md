@@ -30,6 +30,9 @@ I'm a full-stack software engineer and startup founder with over 4 years of expe
 - 🎮 [Dodge The Box](https://khanshaheb34.github.io/Dodge-The-Box/) - Simple game made in Unity
 - 🐍 [Snake Mania](https://github.com/KhanShaheb34/Snake-Mania) - Snake game made with C++ and SFML
 
+
+[![@KhanShaheb34's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=KhanShaheb34&theme=0)](https://git-wrapped.com/2026/KhanShaheb34)
+
 <!--
 ### Tools & Technologies
 
